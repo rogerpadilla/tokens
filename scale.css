@@ -21,10 +21,11 @@
   --text-2xl: 1.5rem;
   --text-3xl: 1.75rem;
 
+  /* Tight steps by role: a mark; what is typed in or pressed, and a photo; what holds them; a large surface. */
   --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
   --radius-full: 9999px;
 
   /* The least a finger can hit, Primer's and Apple's 44px: a button, a page in a pager, a value to pick. */
