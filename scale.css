@@ -31,13 +31,13 @@
   /* The least a finger can hit, Primer's and Apple's 44px: a button, a page in a pager, a value to pick. */
   --control-minTarget: 2.75rem;
   /*
-   * The corners of what is typed in or pressed, in the continuous curve iOS draws: it reads tighter than a round corner
-   * of the same radius, so `curved` where a browser draws it, `round` elsewhere, alike to the eye.
+   * The corners of what is typed in or pressed, in a curve near the continuous one iOS draws, gentler than a squircle,
+   * which reads nearly square at this size: `curved` where a browser draws it, `round` elsewhere, alike to the eye.
    */
   --control-borderRadius-round: var(--radius-md);
   --control-borderRadius-curved: var(--radius-lg);
   --control-borderRadius: var(--control-borderRadius-round);
-  --control-cornerShape: squircle;
+  --control-cornerShape: superellipse(1.5);
 
   --space-3xs: 0.125rem;
   --space-2xs: 0.25rem;
@@ -52,7 +52,7 @@
   --space-5xl: 5rem;
 }
 
-@supports (corner-shape: squircle) {
+@supports (corner-shape: superellipse(1.5)) {
   :root { --control-borderRadius: var(--control-borderRadius-curved); }
 }
 
